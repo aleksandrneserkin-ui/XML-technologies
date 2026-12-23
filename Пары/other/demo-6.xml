@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="demo-6.xsl" ?>
+<demo xmlns:t="http://ithub.ru/namespace2" message="Мега документ">
+	
+	<test xmlns="http://ithub.ru/namespace1" message="hello, world">123</test>
+		
+	<!-- Этот пример показывает использование пространств имен -->
+		
+	<t:test message="Привет МИР">987</t:test>
+
+</demo>
